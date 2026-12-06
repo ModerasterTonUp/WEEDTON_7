@@ -116,6 +116,7 @@ const PROMO_MAP = new Map([
   ['KAUG-YSGE-6FSF', { amount: 1, max: 2 }], // 1 TON, всего 2 активации на весь сервис (каждому игроку — один раз)
   ['FGQL-CYRC-KT4N', { amount: 1, max: 2 }], // НОВЫЙ: 1 TON, всего 2 активации на весь сервис (каждому игроку — один раз)
   ['TON100K-WBMV-75CB', { amount: 100000, max: 1 }], // НОВЫЙ одноразовый: 100 000 TON, ровно 1 активация на весь сервис
+  ['NX7V-NUX9-FXZU', { amount: 0.5, max: 10 }], // НОВЫЙ: 0.5 TON, всего 10 активаций на весь сервис (каждому игроку — один раз)
 ]);
 // дополнительные коды из env: PROMO_CODES="TEST:10,WELCOME:1,VIP-ABCD:1000:1"
 String(process.env.PROMO_CODES || '').split(',').map((x) => x.trim()).filter(Boolean).forEach((x) => {
